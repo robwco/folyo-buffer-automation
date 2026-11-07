@@ -1,69 +1,23 @@
-Six organizations looking for web design partners this week:
+Eight organizations looking for web design partners this week:
 
-→ Global Forest Certification Network - $250K-$300K - multi-site CMS for 11 websites
-→ Florida Court Clerk's Office - $100K-$150K - hosted redesign with AI chatbot option
-→ Family Services Nonprofit - $40K-$90K - Webflow migration and analytics dashboard
-→ Community Services Nonprofit - $30K-$80K - WordPress redesign with events calendar
-→ Women in Hospitality Association - $24K - resource hub and job board
-→ Regional Economic Development Group - $10K - WordPress physician recruitment section
-
-Link in comments 👇
-
----
-
-A Global Forest Certification Network is looking for a web design partner.
-
-$250K-$300K budget.
-
-New flagship website and a multi-site CMS for 11 websites in 11 languages, with content migration, managed hosting, and ongoing development.
-
-Proposals due November 27th if you're interested.
+→ Public Housing Authority - $250K - redesign, CMS, eblast tool, five years hosting
+→ Regional Food Bank - $100K-$150K - WordPress rebuild with a find-food locator
+→ Rural Library District - $100K-$150K - WordPress site with catalog integrations
+→ Historic Small City - $75K-$125K - CMS replacement and full content migration
+→ Rural Housing Nonprofit - $60K-$110K - redesign with a searchable research library
+→ Economic Development District - $40K-$90K - WordPress redevelopment plus newsletters
+→ Community Parks Conservancy - $30K-$80K - redesign with calendar and volunteer tools
+→ Canada-Asia Policy Institute - C$30K - UX research and Figma redesign direction
 
 Link in comments 👇
 
 ---
 
-A Florida Court Clerk's Office is looking for a web design partner.
+A Public Housing Authority is looking for a web design partner.
 
-$100K-$150K budget.
+$250K budget.
 
-Full public website redesign on an open-source CMS, with managed hosting, WCAG 2.2 AA accessibility, and an optional AI chatbot.
-
-Proposals due November 30th if you're interested.
-
-Link in comments 👇
-
----
-
-A Family Services Nonprofit is looking for a web design partner.
-
-$40K-$90K budget.
-
-Webflow migration to an easier-to-edit platform, a refreshed design, and an analytics and KPI dashboard.
-
-Proposals due November 19th if you're interested.
-
-Link in comments 👇
-
----
-
-A Community Services Nonprofit is looking for a web design partner.
-
-$30K-$80K budget.
-
-WordPress redesign built around a get help or give help structure, with an events calendar and donor and volunteer integrations.
-
-Proposals due November 15th if you're interested.
-
-Link in comments 👇
-
----
-
-A Women in Hospitality Association is looking for a web design partner.
-
-$24K budget.
-
-New website with a resource hub, an employer job board, events, and an optional logo refresh.
+Full website redesign and build with a WYSIWYG CMS, searchable property directory, built-in email signup and eblast tool, plus five years of managed hosting and support.
 
 Proposals due November 20th if you're interested.
 
@@ -71,12 +25,84 @@ Link in comments 👇
 
 ---
 
-A Regional Economic Development Group is looking for a web design partner.
+A Regional Food Bank is looking for a web design partner.
 
-$10K budget.
+$100K-$150K budget.
 
-Finish an in-progress WordPress redesign and build a four-page physician recruitment section.
+Concept-to-completion WordPress rebuild with user research, a mobile-first find-food locator, multilingual support, and donation and volunteer integrations.
 
-Proposals due November 16th if you're interested.
+Proposals due November 20th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Rural Library District is looking for a web design partner.
+
+$100K-$150K budget.
+
+Hosted WordPress redesign with Polaris, LibCal, Beanstack, and OverDrive integrations, interactive location maps, and translation, with an optional catalog overlay.
+
+Proposals due December 15th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Historic Small City is looking for a web design partner.
+
+$75K-$125K budget.
+
+Custom website and CMS replacement with full migration of pages, news, events, and PDFs, plus approval workflows, alert banners, and calendar imports.
+
+Proposals due December 7th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Rural Housing Nonprofit is looking for a web design partner.
+
+$60K-$110K budget.
+
+Website redesign that makes a large research and resource library easy to search and filter, with a consulting products hub and analytics dashboards.
+
+Proposals due December 15th if you're interested.
+
+Link in comments 👇
+
+---
+
+An Economic Development District is looking for a web design partner.
+
+$40K-$90K budget.
+
+WordPress redevelopment with a projects directory, featured data resources, and simple templates, plus three digital newsletters a year.
+
+Proposals due November 30th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Community Parks Conservancy is looking for a web design partner.
+
+$30K-$80K budget.
+
+Website redesign with synced event calendars, volunteer registration with waivers, a social-fed news section, and donation integrations.
+
+Proposals due November 30th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Canada-Asia Policy Institute is looking for a web design partner.
+
+C$30K budget.
+
+UX research, a new information architecture for a 1,500-item research archive, and bilingual high-fidelity Figma designs.
+
+Proposals due November 23rd if you're interested.
 
 Link in comments 👇
