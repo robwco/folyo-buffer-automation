@@ -1,69 +1,69 @@
 Five organizations looking for web design partners this week:
 
-→ Coastal City Government - $100K-$150K - CMS rebuild with AI search
-→ Regional Economic Alliance - $75K-$125K - four logos and four websites
-→ Workforce Development Nonprofit - $10K-$30K - interim website maintenance
-→ Family Services Nonprofit - $20K - redesign with better site search
-→ Refugee Aid Organization - $12K + $8K/year - bilingual WordPress upgrades
+→ Regional Workforce Board - $75K-$125K - accessible site, CMS, document remediation
+→ Water Utility - $60K-$110K - full rebuild with emergency alerts
+→ Library Nonprofit - $50K-$100K - WordPress redesign, book awards archive
+→ Historic Community Center - $40K-$90K - redesign, oral histories, rental pages
+→ South Pacific Tourism Board - $45K - bilingual WordPress visitor site
 
 Link in comments 👇
 
 ---
 
-A Coastal City Government is looking for a web design partner.
-
-$100K-$150K budget.
-
-Full website replacement with a decentralized CMS, AI-assisted search, multilingual translation, and emergency alert tools.
-
-Proposals due December 3rd if you're interested.
-
-Link in comments 👇
-
----
-
-A Regional Economic Alliance is looking for a design partner.
+A Regional Workforce Board is looking for a web design partner.
 
 $75K-$125K budget.
 
-New logos, shared brand guidelines, and four websites for the alliance and three affiliated initiatives.
+A new accessible website for employers and job seekers, with a CMS, document repository, and Section 508 and WCAG testing.
 
-Proposals due November 20th if you're interested.
-
-Link in comments 👇
-
----
-
-A Workforce Development Nonprofit is looking for a web partner.
-
-$10K-$30K budget.
-
-Six months of website maintenance, security monitoring, backups, and content updates while a new site is built.
-
-Proposals due November 20th if you're interested.
+Proposals due November 30th if you're interested.
 
 Link in comments 👇
 
 ---
 
-A Family Services Nonprofit is looking for a web design partner.
+A Water Utility is looking for a web design partner.
 
-$20K budget.
+$60K-$110K budget.
 
-Website redesign and rebuild with audience-based navigation, reliable site and document search, and staff-managed forms.
+Full website rebuild with staff-controlled emergency alerts, payment portal connections, and secure managed hosting.
 
-Proposals due January 4th if you're interested.
+Proposals due December 4th if you're interested.
 
 Link in comments 👇
 
 ---
 
-A Refugee Aid Organization is looking for a WordPress partner.
+A Library Nonprofit is looking for a web design partner.
 
-$12K + $8K/year budget.
+$50K-$100K budget.
 
-Audit and upgrades for a bilingual English and Arabic site, covering mobile, accessibility, and performance, then an ongoing retainer.
+WordPress redesign built on a completed site blueprint, with a board portal and a filterable book awards archive.
 
-Proposals due November 20th if you're interested.
+Proposals due January 18th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Historic Community Center is looking for a web design partner.
+
+$40K-$90K budget.
+
+Redesign and content rewrite with space rental pages, a virtual tour, oral histories, and a historical timeline.
+
+Proposals due December 18th if you're interested.
+
+Link in comments 👇
+
+---
+
+A South Pacific Tourism Board is looking for a web design partner.
+
+$45K budget.
+
+Bilingual French and English WordPress redesign with a tourism database integration, events calendar, and special offers.
+
+Proposals due November 30th if you're interested.
 
 Link in comments 👇
