@@ -1,69 +1,82 @@
-Five organizations looking for web design partners this week:
+Six organizations looking for web design partners this week:
 
-→ Regional Workforce Board - $75K-$125K - accessible site, CMS, document remediation
-→ Water Utility - $60K-$110K - full rebuild with emergency alerts
-→ Library Nonprofit - $50K-$100K - WordPress redesign, book awards archive
-→ Historic Community Center - $40K-$90K - redesign, oral histories, rental pages
-→ South Pacific Tourism Board - $45K - bilingual WordPress visitor site
+→ State Tourism Authority - $250K-$300K - WordPress rebuild for 12M-visitor travel site
+→ Provincial Medical Regulator - $100K-$150K - brand refresh + full website redesign
+→ Continuing Education Accreditor - $140K - marketing strategy, rebrand, new website
+→ Regional Highway Tourism Site - $75K-$125K - offline trip planner + visitor guide
+→ Museum Collections Network - $50K-$100K - redesign of 70-museum collections portal
+→ Sexual Health Education Nonprofit - $60K - new website within existing brand
 
 Link in comments 👇
 
 ---
 
-A Regional Workforce Board is looking for a web design partner.
+A State Tourism Authority is looking for a web design partner.
+
+$250K-$300K budget.
+
+Custom WordPress rebuild of a travel site with 12 million+ annual visitors and 15,000+ partner listings, plus three microsites and full content migration.
+
+Proposals due February 3rd if you're interested.
+
+Link in comments 👇
+
+---
+
+A Provincial Medical Regulator is looking for a design partner.
+
+$100K-$150K budget.
+
+Visual identity refresh, component-based design system, user research, and a full website redesign built to WCAG 2.2 AA.
+
+Proposals due December 21st if you're interested.
+
+Link in comments 👇
+
+---
+
+A Continuing Education Accreditor is looking for a design partner.
+
+$140K budget.
+
+Marketing strategy, brand refinement, and a rebuild of its 1,000+ page website with audience journeys and content structured for AI search.
+
+Proposals due December 21st if you're interested.
+
+Link in comments 👇
+
+---
+
+A Regional Highway Tourism Site is looking for a web design partner.
 
 $75K-$125K budget.
 
-A new accessible website for employers and job seekers, with a CMS, document repository, and Section 508 and WCAG testing.
+Mobile-first rebuild with an offline trip planner that generates personalized itineraries, moderated traveler reviews, and a print-ready visitor guide.
 
-Proposals due November 30th if you're interested.
-
-Link in comments 👇
-
----
-
-A Water Utility is looking for a web design partner.
-
-$60K-$110K budget.
-
-Full website rebuild with staff-controlled emergency alerts, payment portal connections, and secure managed hosting.
-
-Proposals due December 4th if you're interested.
+Proposals due December 8th if you're interested.
 
 Link in comments 👇
 
 ---
 
-A Library Nonprofit is looking for a web design partner.
+A Museum Collections Network is looking for a web design partner.
 
 $50K-$100K budget.
 
-WordPress redesign built on a completed site blueprint, with a board portal and a filterable book awards archive.
+Redesign of a statewide portal pulling collections from nearly 70 museums, with expanded search, WCAG 2.2 AA, and data sync monitoring tools.
 
-Proposals due January 18th if you're interested.
-
-Link in comments 👇
-
----
-
-A Historic Community Center is looking for a web design partner.
-
-$40K-$90K budget.
-
-Redesign and content rewrite with space rental pages, a virtual tour, oral histories, and a historical timeline.
-
-Proposals due December 18th if you're interested.
+Proposals due January 13th if you're interested.
 
 Link in comments 👇
 
 ---
 
-A South Pacific Tourism Board is looking for a web design partner.
+A Sexual Health Education Nonprofit is looking for a web design partner.
 
-$45K budget.
+$60K budget.
 
-Bilingual French and English WordPress redesign with a tourism database integration, events calendar, and special offers.
+New website within its existing brand kit, covering design, development, integrations, content migration, hosting, and launch.
 
-Proposals due November 30th if you're interested.
+Proposals due December 11th if you're interested.
 
 Link in comments 👇
