@@ -1,57 +1,44 @@
-Six organizations looking for web design partners this week:
+Five organizations looking for web design partners this week:
 
-→ State Tourism Authority - $250K-$300K - WordPress rebuild for 12M-visitor travel site
-→ Provincial Medical Regulator - $100K-$150K - brand refresh + full website redesign
-→ Continuing Education Accreditor - $140K - marketing strategy, rebrand, new website
-→ Regional Highway Tourism Site - $75K-$125K - offline trip planner + visitor guide
-→ Museum Collections Network - $50K-$100K - redesign of 70-museum collections portal
-→ Sexual Health Education Nonprofit - $60K - new website within existing brand
-
-Link in comments 👇
-
----
-
-A State Tourism Authority is looking for a web design partner.
-
-$250K-$300K budget.
-
-Custom WordPress rebuild of a travel site with 12 million+ annual visitors and 15,000+ partner listings, plus three microsites and full content migration.
-
-Proposals due February 3rd if you're interested.
+→ Metro Detroit City - $125K-$175K - new site, AI chatbot, PDF migration
+→ Pacific Northwest City - $100K-$150K - custom WordPress rebuild with SSO
+→ Public Housing Authority - $50K-$100K - accessible site with hosting and support
+→ Downtown Improvement District - $50K-$100K - events calendar with text alerts
+→ Statewide Health Center Network - $81K - WordPress site with provider finder
 
 Link in comments 👇
 
 ---
 
-A Provincial Medical Regulator is looking for a design partner.
+A Metro Detroit City is looking for a design partner.
+
+$125K-$175K budget.
+
+New municipal website and internal staff site, with an AI chatbot, meeting tools, and accessible conversion of thousands of PDFs.
+
+Proposals due December 15th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Pacific Northwest City is looking for a design partner.
 
 $100K-$150K budget.
 
-Visual identity refresh, component-based design system, user research, and a full website redesign built to WCAG 2.2 AA.
+Custom WordPress rebuild with resident user research, WCAG 2.2 AA, Microsoft Entra SSO, and GIS and forms integrations.
 
-Proposals due December 21st if you're interested.
-
-Link in comments 👇
-
----
-
-A Continuing Education Accreditor is looking for a design partner.
-
-$140K budget.
-
-Marketing strategy, brand refinement, and a rebuild of its 1,000+ page website with audience journeys and content structured for AI search.
-
-Proposals due December 21st if you're interested.
+Proposals due December 7th if you're interested.
 
 Link in comments 👇
 
 ---
 
-A Regional Highway Tourism Site is looking for a web design partner.
+A Public Housing Authority is looking for a design partner.
 
-$75K-$125K budget.
+$50K-$100K budget.
 
-Mobile-first rebuild with an offline trip planner that generates personalized itineraries, moderated traveler reviews, and a print-ready visitor guide.
+Mobile-first site for applicants, residents, and landlords, with a waiting list page, forms library, Spanish translation, and managed hosting.
 
 Proposals due December 8th if you're interested.
 
@@ -59,24 +46,24 @@ Link in comments 👇
 
 ---
 
-A Museum Collections Network is looking for a web design partner.
+A Downtown Improvement District is looking for a design partner.
 
 $50K-$100K budget.
 
-Redesign of a statewide portal pulling collections from nearly 70 museums, with expanded search, WCAG 2.2 AA, and data sync monitoring tools.
+New website launching with a rebrand, featuring an events and road closure calendar with text alerts, a business portal, and a property lookup.
 
-Proposals due January 13th if you're interested.
+Proposals due December 31st if you're interested.
 
 Link in comments 👇
 
 ---
 
-A Sexual Health Education Nonprofit is looking for a web design partner.
+A Statewide Health Center Network is looking for a design partner.
 
-$60K budget.
+$81K budget.
 
-New website within its existing brand kit, covering design, development, integrations, content migration, hosting, and launch.
+WordPress redesign with a provider finder, location finder with maps, Spanish translation, and donation integration.
 
-Proposals due December 11th if you're interested.
+Proposals due November 30th if you're interested.
 
 Link in comments 👇
