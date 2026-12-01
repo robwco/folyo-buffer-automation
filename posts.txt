@@ -1,20 +1,33 @@
-Five organizations looking for web design partners this week:
+Six organizations looking for web design partners this week:
 
-→ Metro Detroit City - $125K-$175K - new site, AI chatbot, PDF migration
-→ Pacific Northwest City - $100K-$150K - custom WordPress rebuild with SSO
-→ Public Housing Authority - $50K-$100K - accessible site with hosting and support
-→ Downtown Improvement District - $50K-$100K - events calendar with text alerts
-→ Statewide Health Center Network - $81K - WordPress site with provider finder
+→ Domestic Violence Legal Resource - $275K - Drupal 11 migration + AI search tool
+→ Canadian Capital City - $150K-$200K - full municipal site redesign + hosting
+→ Farmworker Services Nonprofit - $75K-$125K - bilingual site with online merch store
+→ Texas Economic Development Corporation - $60K-$110K - site selector with GIS property database
+→ Campus Dialogue Nonprofit - $75K - audience-centered site with partner portal
+→ County Tourism Authority - $70K - trip-planning site that drives overnight stays
 
 Link in comments 👇
 
 ---
 
-A Metro Detroit City is looking for a design partner.
+A Domestic Violence Legal Resource is looking for a design partner.
 
-$125K-$175K budget.
+$275K budget.
 
-New municipal website and internal staff site, with an AI chatbot, meeting tools, and accessible conversion of thousands of PDFs.
+Drupal 7 to Drupal 11 migration for a site reaching 3.9 million users a year, plus an AI-powered search tool and survivor-focused safety features.
+
+Proposals due January 25th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Canadian Capital City is looking for a design partner.
+
+$150K-$200K budget.
+
+Full municipal website redesign with content writing, migration of 4,000 content objects, a reusable design system, and five years of hosting.
 
 Proposals due December 15th if you're interested.
 
@@ -22,48 +35,48 @@ Link in comments 👇
 
 ---
 
-A Pacific Northwest City is looking for a design partner.
+A Farmworker Services Nonprofit is looking for a design partner.
 
-$100K-$150K budget.
+$75K-$125K budget.
 
-Custom WordPress rebuild with resident user research, WCAG 2.2 AA, Microsoft Entra SSO, and GIS and forms integrations.
+Bilingual English/Spanish website for its 60th anniversary, with audience pages, an online merch store, donor integrations, and a year of support.
 
-Proposals due December 7th if you're interested.
-
-Link in comments 👇
-
----
-
-A Public Housing Authority is looking for a design partner.
-
-$50K-$100K budget.
-
-Mobile-first site for applicants, residents, and landlords, with a waiting list page, forms library, Spanish translation, and managed hosting.
-
-Proposals due December 8th if you're interested.
+Proposals due December 16th if you're interested.
 
 Link in comments 👇
 
 ---
 
-A Downtown Improvement District is looking for a design partner.
+A Texas Economic Development Corporation is looking for a design partner.
 
-$50K-$100K budget.
+$60K-$110K budget.
 
-New website launching with a rebrand, featuring an events and road closure calendar with text alerts, a business portal, and a property lookup.
+New site for site selectors and investors with a GIS property database, a demographics data center, and an incentives portal.
 
-Proposals due December 31st if you're interested.
+Proposals due January 7th if you're interested.
 
 Link in comments 👇
 
 ---
 
-A Statewide Health Center Network is looking for a design partner.
+A Campus Dialogue Nonprofit is looking for a design partner.
 
-$81K budget.
+$75K budget.
 
-WordPress redesign with a provider finder, location finder with maps, Spanish translation, and donation integration.
+Audience-centered website with a login-protected partner portal, searchable research, HubSpot lead capture, and a migration off Craft CMS.
 
-Proposals due November 30th if you're interested.
+Proposals due January 12th if you're interested.
+
+Link in comments 👇
+
+---
+
+A County Tourism Authority is looking for a design partner.
+
+$70K budget.
+
+Trip-planning website with itineraries, hotel referral tracking, community event submissions, partner logins, and structured data for AI search.
+
+Proposals due January 8th if you're interested.
 
 Link in comments 👇
