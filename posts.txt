@@ -1,57 +1,22 @@
-Six organizations looking for web design partners this week:
+Seven organizations looking for web design partners this week:
 
-→ Domestic Violence Legal Resource - $275K - Drupal 11 migration + AI search tool
-→ Canadian Capital City - $150K-$200K - full municipal site redesign + hosting
-→ Farmworker Services Nonprofit - $75K-$125K - bilingual site with online merch store
-→ Texas Economic Development Corporation - $60K-$110K - site selector with GIS property database
-→ Campus Dialogue Nonprofit - $75K - audience-centered site with partner portal
-→ County Tourism Authority - $70K - trip-planning site that drives overnight stays
-
-Link in comments 👇
-
----
-
-A Domestic Violence Legal Resource is looking for a design partner.
-
-$275K budget.
-
-Drupal 7 to Drupal 11 migration for a site reaching 3.9 million users a year, plus an AI-powered search tool and survivor-focused safety features.
-
-Proposals due January 25th if you're interested.
+→ Southern California City - $150K - website redesign with managed hosting
+→ Community Health Center - $110K - multilingual patient-first WordPress redesign
+→ Arizona Tourism Office - $100K - tourism site plus economic development site
+→ Downtown Improvement District - $90K - messaging, identity and rollout rebrand
+→ Rural Tourism Authority - $30K - destination brand, slogans and toolkit
+→ School Nutrition Association - $25K - Wild Apricot website redesign and migration
+→ Community Farmers' Market - $7.5K - logo, icons and illustration identity
 
 Link in comments 👇
 
 ---
 
-A Canadian Capital City is looking for a design partner.
+A Southern California City is looking for a web design partner.
 
-$150K-$200K budget.
+$100K-$150K budget.
 
-Full municipal website redesign with content writing, migration of 4,000 content objects, a reusable design system, and five years of hosting.
-
-Proposals due December 15th if you're interested.
-
-Link in comments 👇
-
----
-
-A Farmworker Services Nonprofit is looking for a design partner.
-
-$75K-$125K budget.
-
-Bilingual English/Spanish website for its 60th anniversary, with audience pages, an online merch store, donor integrations, and a year of support.
-
-Proposals due December 16th if you're interested.
-
-Link in comments 👇
-
----
-
-A Texas Economic Development Corporation is looking for a design partner.
-
-$60K-$110K budget.
-
-New site for site selectors and investors with a GIS property database, a demographics data center, and an incentives portal.
+Full website redesign with managed hosting, a CMS with approval workflows, multilingual translation, and an AI chatbot integration.
 
 Proposals due January 7th if you're interested.
 
@@ -59,24 +24,72 @@ Link in comments 👇
 
 ---
 
-A Campus Dialogue Nonprofit is looking for a design partner.
+A Community Health Center is looking for a web design partner.
 
-$75K budget.
+$60K-$110K budget.
 
-Audience-centered website with a login-protected partner portal, searchable research, HubSpot lead capture, and a migration off Craft CMS.
+Custom WordPress redesign with patient-first navigation, WCAG 2.2 AA, and support for English, Spanish, Arabic, and Chinese.
 
-Proposals due January 12th if you're interested.
+Proposals due January 11th if you're interested.
 
 Link in comments 👇
 
 ---
 
-A County Tourism Authority is looking for a design partner.
+An Arizona Tourism Office is looking for a web design partner.
 
-$70K budget.
+$100K budget.
 
-Trip-planning website with itineraries, hotel referral tracking, community event submissions, partner logins, and structured data for AI search.
+A tourism site redesign plus a new economic development site with a GIS-mapped property database and data visualizations.
+
+Proposals due December 15th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Downtown Improvement District is looking for a branding partner.
+
+$40K-$90K budget.
+
+A full rebrand covering messaging, visual identity, and rollout across downtown programs and events.
+
+Proposals due December 15th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Rural Tourism Authority is looking for a branding partner.
+
+$30K budget.
+
+A destination brand with community research, slogans tested with real travelers, a logo suite, and a partner toolkit.
 
 Proposals due January 8th if you're interested.
+
+Link in comments 👇
+
+---
+
+A School Nutrition Association is looking for a web design partner.
+
+$10K-$25K budget.
+
+Website redesign and migration from StarChapter to Wild Apricot, with members-only pages and admin training.
+
+Proposals due December 20th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Community Farmers' Market is looking for a design partner.
+
+$7.5K budget.
+
+A new logo and visual identity with vendor icons, an illustration motif for merch and murals, and an Instagram template.
+
+Proposals due December 22nd if you're interested.
 
 Link in comments 👇
