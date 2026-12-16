@@ -1,20 +1,33 @@
-Five organizations looking for web design partners this week:
+Six organizations looking for web design partners this week:
 
-→ Coastal Tourism Destination - $120K/year - website, SEO, social, content retainer
-→ County Economic Development Office - $60K-$110K - investor site with property search
-→ Children's Disability Charity - $40K-$90K - WordPress redesign with CRM and donations
-→ Colorado Mountain Town - $30K-$80K - municipal website, hosting, and administration
-→ Community Farmers Market - $25K-$75K - 25th-anniversary brand refresh and website
+→ Major Research University - $100K-$150K - admissions and financial aid WordPress rebuild
+→ Eight-County Human Services Agency - $40K-$90K - accessible programs and services website
+→ New River Gorge Town - $30K-$80K - accessible municipal site for residents and visitors
+→ Community Wealth-Building Nonprofit - $25K-$75K - website redesign for homeownership programs
+→ Small Tennessee City - $25K-$75K - city website with resident alerts and newsletters
+→ County Public Health Agency - $25K-$75K - rebrand and reintroduction campaign toolkit
 
 Link in comments 👇
 
 ---
 
-A Coastal Tourism Destination is looking for a marketing partner.
+A Major Research University is looking for a design partner.
 
-$120K/year budget.
+$100K-$150K budget.
 
-Two-year program covering tourism website updates, SEO and paid search, social media, and locally produced photo and video content.
+Redesign of its Admissions and Financial Aid websites on a shared custom WordPress theme, with UX mapping, a flexible component library, WCAG 2.2 AA, and ongoing maintenance.
+
+Proposals due February 16th if you're interested.
+
+Link in comments 👇
+
+---
+
+An Eight-County Human Services Agency is looking for a design partner.
+
+$40K-$90K budget.
+
+New accessible website for its programs and services, with a staff-friendly CMS, search, forms, content migration, and WCAG 2.1 AA testing.
 
 Proposals due December 29th if you're interested.
 
@@ -22,11 +35,23 @@ Link in comments 👇
 
 ---
 
-A County Economic Development Office is looking for a design partner.
+A New River Gorge Town is looking for a design partner.
 
-$60K-$110K budget.
+$30K-$80K budget.
 
-Economic development website redesign with a property search, business and incentive resources, and WCAG 2.2 AA accessibility.
+New municipal website for residents and visitors, with events, meetings and agendas, a document library, online payments, and accessibility built in.
+
+Proposals due January 21st if you're interested.
+
+Link in comments 👇
+
+---
+
+A Community Wealth-Building Nonprofit is looking for a design partner.
+
+$25K-$75K budget.
+
+Website redesign for its business ownership and homeownership programs, covering discovery, accessible design, content migration, and staff training.
 
 Proposals due January 8th if you're interested.
 
@@ -34,36 +59,24 @@ Link in comments 👇
 
 ---
 
-A Children's Disability Charity is looking for a design partner.
-
-$40K-$90K budget.
-
-Story-led WordPress redesign connected to its CRM and donation gateway, with SEO and answer engine optimization.
-
-Proposals due December 19th if you're interested.
-
-Link in comments 👇
-
----
-
-A Colorado Mountain Town is looking for a design partner.
-
-$30K-$80K budget.
-
-New municipal website with meeting agendas, public notices, calendars, and forms, plus three years of hosting and administration.
-
-Proposals due December 28th if you're interested.
-
-Link in comments 👇
-
----
-
-A Community Farmers Market is looking for a design partner.
+A Small Tennessee City is looking for a design partner.
 
 $25K-$75K budget.
 
-25th-anniversary brand refresh with a logo suite and brand guidelines, plus an optional website redesign and signage templates.
+New city website on a non-proprietary CMS, with resident alerts and SMS, a newsletter tool, emergency banners, and ongoing hosting and support.
 
-Proposals due January 31st if you're interested.
+Proposals due January 15th if you're interested.
+
+Link in comments 👇
+
+---
+
+A County Public Health Agency is looking for a branding partner.
+
+$25K-$75K budget.
+
+Rebrand with a refreshed logo, palette, typography, and brand standards manuals, plus an evergreen toolkit for social, newsletter, media, and web.
+
+Proposals due December 22nd if you're interested.
 
 Link in comments 👇
