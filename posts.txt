@@ -1,45 +1,45 @@
 Six organizations looking for web design partners this week:
 
-→ Major Research University - $100K-$150K - admissions and financial aid WordPress rebuild
-→ Eight-County Human Services Agency - $40K-$90K - accessible programs and services website
-→ New River Gorge Town - $30K-$80K - accessible municipal site for residents and visitors
-→ Community Wealth-Building Nonprofit - $25K-$75K - website redesign for homeownership programs
-→ Small Tennessee City - $25K-$75K - city website with resident alerts and newsletters
-→ County Public Health Agency - $25K-$75K - rebrand and reintroduction campaign toolkit
+→ Fashion and Design College - $200K-$250K - master brand, identity and design system
+→ Financial Services Regulator - $150K-$200K - website and AI-enabled services design
+→ University Law School - $100K-$150K - Drupal 11 website rebuild
+→ Utah Festival City - $75K-$125K - citizen-centric city website and CMS
+→ Wikipedia Education Nonprofit - $100K - research-led rebrand and naming
+→ Regional Tourism Association - $80K - eight-county strategy and rebrand
 
 Link in comments 👇
 
 ---
 
-A Major Research University is looking for a design partner.
+A Fashion and Design College is looking for a design partner.
+
+$200K-$250K budget.
+
+Master brand strategy, a new visual identity, sub-brand architecture, a digital design system, and website design guidelines.
+
+Proposals due February 1st if you're interested.
+
+Link in comments 👇
+
+---
+
+A Financial Services Regulator is looking for a design partner.
+
+$150K-$200K budget.
+
+Service design, UX, and content governance for a 400,000-visitor Drupal website, plus AI-powered search and services.
+
+Proposals due January 4th if you're interested.
+
+Link in comments 👇
+
+---
+
+A University Law School is looking for a web design partner.
 
 $100K-$150K budget.
 
-Redesign of its Admissions and Financial Aid websites on a shared custom WordPress theme, with UX mapping, a flexible component library, WCAG 2.2 AA, and ongoing maintenance.
-
-Proposals due February 16th if you're interested.
-
-Link in comments 👇
-
----
-
-An Eight-County Human Services Agency is looking for a design partner.
-
-$40K-$90K budget.
-
-New accessible website for its programs and services, with a staff-friendly CMS, search, forms, content migration, and WCAG 2.1 AA testing.
-
-Proposals due December 29th if you're interested.
-
-Link in comments 👇
-
----
-
-A New River Gorge Town is looking for a design partner.
-
-$30K-$80K budget.
-
-New municipal website for residents and visitors, with events, meetings and agendas, a document library, online payments, and accessibility built in.
+Redesign, rebuild, and migration on Drupal 11 and Pantheon, with reusable components, better search, and AEO/GEO optimization.
 
 Proposals due January 21st if you're interested.
 
@@ -47,23 +47,23 @@ Link in comments 👇
 
 ---
 
-A Community Wealth-Building Nonprofit is looking for a design partner.
+A Utah Festival City is looking for a web design partner.
 
-$25K-$75K budget.
+$75K-$125K budget.
 
-Website redesign for its business ownership and homeownership programs, covering discovery, accessible design, content migration, and staff training.
+A citizen-centric city website with an easy CMS, event registration, online payments, and emergency alert integration.
 
-Proposals due January 8th if you're interested.
+Proposals due February 1st if you're interested.
 
 Link in comments 👇
 
 ---
 
-A Small Tennessee City is looking for a design partner.
+A Wikipedia Education Nonprofit is looking for a design partner.
 
-$25K-$75K budget.
+$100K budget.
 
-New city website on a non-proprietary CMS, with resident alerts and SMS, a newsletter tool, emergency banners, and ongoing hosting and support.
+Research-driven brand assessment, brand architecture, and naming and identity for a new learning platform.
 
 Proposals due January 15th if you're interested.
 
@@ -71,12 +71,12 @@ Link in comments 👇
 
 ---
 
-A County Public Health Agency is looking for a branding partner.
+A Regional Tourism Association is looking for a design partner.
 
-$25K-$75K budget.
+$80K budget.
 
-Rebrand with a refreshed logo, palette, typography, and brand standards manuals, plus an evergreen toolkit for social, newsletter, media, and web.
+A three-year strategy, county brand workshops, and a full rebrand for an eight-county Northern California destination.
 
-Proposals due December 22nd if you're interested.
+Proposals due January 5th if you're interested.
 
 Link in comments 👇
