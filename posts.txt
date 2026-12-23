@@ -1,33 +1,25 @@
-Six organizations looking for web design partners this week:
+Ten organizations looking for web design partners this week:
 
-→ Fashion and Design College - $200K-$250K - master brand, identity and design system
-→ Financial Services Regulator - $150K-$200K - website and AI-enabled services design
-→ University Law School - $100K-$150K - Drupal 11 website rebuild
-→ Utah Festival City - $75K-$125K - citizen-centric city website and CMS
-→ Wikipedia Education Nonprofit - $100K - research-led rebrand and naming
-→ Regional Tourism Association - $80K - eight-county strategy and rebrand
-
-Link in comments 👇
-
----
-
-A Fashion and Design College is looking for a design partner.
-
-$200K-$250K budget.
-
-Master brand strategy, a new visual identity, sub-brand architecture, a digital design system, and website design guidelines.
-
-Proposals due February 1st if you're interested.
+→ Georgia City - $275K - new website and accessible design system
+→ California Community College - $150K-$200K - student-centered Drupal website rebuild
+→ California Tourism Bureau - $100K-$150K - custom tourism site with interactive map
+→ Colorado Mountain Town - $75K-$125K - photo- and video-forward tourism website
+→ Georgia Economic Development Authority - $75K-$125K - full rebrand and new website
+→ Missouri City - $60K-$110K - turnkey city website redesign
+→ Historic Delaware City - $50K-$100K - city website and .gov move
+→ Minnesota Library System - $40K-$90K - simpler website with unified search
+→ Commuter Transportation Program - $30K-$80K - brand refresh and print materials
+→ Alberta Casino Resort - $55K CAD - rebrand for iGaming expansion
 
 Link in comments 👇
 
 ---
 
-A Financial Services Regulator is looking for a design partner.
+A Commuter Transportation Program is looking for a design partner.
 
-$150K-$200K budget.
+$30K-$80K budget.
 
-Service design, UX, and content governance for a 400,000-visitor Drupal website, plus AI-powered search and services.
+A brand refresh with an updated logo, brand guidelines, information packets, flyers, and social media posts.
 
 Proposals due January 4th if you're interested.
 
@@ -35,35 +27,35 @@ Link in comments 👇
 
 ---
 
-A University Law School is looking for a web design partner.
+A Minnesota Library System is looking for a web design partner.
 
-$100K-$150K budget.
+$40K-$90K budget.
 
-Redesign, rebuild, and migration on Drupal 11 and Pantheon, with reusable components, better search, and AEO/GEO optimization.
+A smaller, cleaner website with one search bar for the site, catalog, and events, plus book carousels and a drag-and-drop editor.
 
-Proposals due January 21st if you're interested.
-
-Link in comments 👇
-
----
-
-A Utah Festival City is looking for a web design partner.
-
-$75K-$125K budget.
-
-A citizen-centric city website with an easy CMS, event registration, online payments, and emergency alert integration.
-
-Proposals due February 1st if you're interested.
+Proposals due January 7th if you're interested.
 
 Link in comments 👇
 
 ---
 
-A Wikipedia Education Nonprofit is looking for a design partner.
+An Alberta Casino Resort is looking for a design partner.
 
-$100K budget.
+$55K CAD budget.
 
-Research-driven brand assessment, brand architecture, and naming and identity for a new learning platform.
+A modern rebrand for its iGaming expansion, with positioning, a new logo system, brand guidelines, and web, print, and signage mockups.
+
+Proposals due January 7th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Georgia City is looking for a web design partner.
+
+$275K budget.
+
+A completely new website with resident-tested navigation, an accessible design system, and human-reviewed Spanish translation.
 
 Proposals due January 15th if you're interested.
 
@@ -71,12 +63,72 @@ Link in comments 👇
 
 ---
 
-A Regional Tourism Association is looking for a design partner.
+A California Community College is looking for a web design partner.
 
-$80K budget.
+$150K-$200K budget.
 
-A three-year strategy, county brand workshops, and a full rebrand for an eight-county Northern California destination.
+A complete Drupal rebuild organized around students, with user research, content strategy, UX, search, and content migration.
 
-Proposals due January 5th if you're interested.
+Proposals due January 20th if you're interested.
+
+Link in comments 👇
+
+---
+
+A California Tourism Bureau is looking for a web design partner.
+
+$100K-$150K budget.
+
+A custom, highly visual tourism website with an events calendar, itineraries, and an interactive map with up to 100 locations.
+
+Proposals due January 29th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Colorado Mountain Town is looking for a web design partner.
+
+$75K-$125K budget.
+
+A photo- and video-forward tourism website on WordPress, Craft CMS, or Drupal, with content migration and technical SEO.
+
+Proposals due January 15th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Georgia Economic Development Authority is looking for a design partner.
+
+$75K-$125K budget.
+
+A full rebrand and new website, including positioning, a naming review, three identity concepts, and marketing templates.
+
+Proposals due January 29th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Missouri City is looking for a web design partner.
+
+$60K-$110K budget.
+
+A turnkey website redesign with task-based navigation, strong search, content migration, and permitting, GIS, and payment integrations.
+
+Proposals due January 29th if you're interested.
+
+Link in comments 👇
+
+---
+
+A Historic Delaware City is looking for a web design partner.
+
+$50K-$100K budget.
+
+A redesigned city website with an events calendar, live-streamed meetings, emergency alerts, and a move to a new .gov domain.
+
+Proposals due January 27th if you're interested.
 
 Link in comments 👇
